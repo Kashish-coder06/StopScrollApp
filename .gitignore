@@ -1,0 +1,14 @@
+# Local environment and secret files
+.env
+.env.*
+!.env.example
+!.env.*.example
+.envrc
+
+# Android and IDE build artifacts
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+.DS_Store
